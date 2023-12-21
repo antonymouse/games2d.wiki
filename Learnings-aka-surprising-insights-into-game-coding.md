@@ -1,0 +1,6 @@
+### Testing is useless
+Writing unit tests for the code related to graphics requires so much stubbing, that the effort to write the tests is much larger than the benefits from testing. For a commercial product there is, of course, an extra benefit to testing but it provides some insight into the reasons for many commercial games to come out clearly insufficiently tested.
+### Decision making tries to be distributed
+Each component participating in an interaction needs to know about the interaction and make the decision to do that. Such interactions are quite rare in a commercial (enterprise) software development and for many good reasons. I probably should change how that is done in this code, too. Selecting one decision-making component and getting it to send a compelling message to other components though a mediator would likely work better.
+### Encapsulation is surprisingly hard
+There are some natural "monopolies" in this world: screen buffer, input devices and it's really tempting to make them all-knowing aggregates. They do have logic by necessity and adding some more is easy. Breaks encapsulation and makes everything harder to change, of course.
