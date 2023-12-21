@@ -2,7 +2,7 @@ The test game for 2d platformer is about a frog
 ![frog_v2_right_tile00](https://github.com/antonymouse/games2d/assets/44349420/4b5d1934-09ce-4db1-9bde-5c7bc1c7d903)
 jumping from one plant leaf 
 ![leaf_tile_64](https://github.com/antonymouse/games2d/assets/44349420/50d04cde-1c0e-4905-829b-7514fab261b5)
- in the pond of water 
+ to another in a pond of water 
 ![water_tile_64](https://github.com/antonymouse/games2d/assets/44349420/8f3d46a3-a30b-44f1-b7ae-582e7845bb35)
  to another. The frog is directed by the keyboard's movement keys. The frog has configurable max jump distance. Each jump direction has its own animation with configurable number of frames. Each frame in the sequence has a configurable animation length, expressed as a ration of total jump duration. The total jump duration is determined by the jump distance.  The pond (the game map) is made of 64x64 tiles. Each animation frame is also a 64x64 tile.
 There is also an evil frog-eating plant 
