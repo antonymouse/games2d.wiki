@@ -4,7 +4,7 @@ jumping from one plant leaf
 ![leaf_tile_64](https://github.com/antonymouse/games2d/assets/44349420/50d04cde-1c0e-4905-829b-7514fab261b5)
  to another in a pond of water 
 ![water_tile_64](https://github.com/antonymouse/games2d/assets/44349420/8f3d46a3-a30b-44f1-b7ae-582e7845bb35)
- to another. The frog is directed by the keyboard's movement keys. The frog has configurable max jump distance. Each jump direction has its own animation with configurable number of frames. Each frame in the sequence has a configurable animation length, expressed as a ration of total jump duration. The total jump duration is determined by the jump distance.  The pond (the game map) is made of 64x64 tiles. Each animation frame is also a 64x64 tile.
+ .The frog is directed by the keyboard's movement keys. The frog has configurable max jump distance. Each jump direction has its own animation with configurable number of frames. Each frame in the sequence has a configurable animation length, expressed as a ration of total jump duration. The total jump duration is determined by the jump distance.  The pond (the game map) is made of 64x64 tiles. Each animation frame is also a 64x64 tile.
 There is also an evil frog-eating plant 
 ![plant00](https://github.com/antonymouse/games2d/assets/44349420/9100162c-c960-44ca-9e13-86f59445cff6)
  sitting in a predefined location(s) of the pond's map, waiting for the frog to jump nearby. The plant has a configurable max grab radius and if it sees frog jumping within that radius and can intercept the frog during the jump, it pounces. A successful pounce ends the level. Currently there is no reload or next level. Plant movements are also represented by configurable animations just like the frog's.
