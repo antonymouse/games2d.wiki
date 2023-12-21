@@ -1,1 +1,2 @@
 Welcome to the games2d wiki!
+The project (as described in the README) is about gaining insights into programming abstractions of game coding by developing customizable gaming platforms. As a start, I am developing 2d platformer. Of course, there is a plenty of code available for 2d platformers in text books, open source etc. That will give me an opportunity to compare abstractions I use based on classical software development (OOP, design patters, DI etc) with abstractions used by people with a history of actual game development experience.
