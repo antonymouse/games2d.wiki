@@ -28,3 +28,7 @@ a Sprite needs to decide on these things, an Interaction has 2-step configuratio
 A Level configures an Interaction with a map of Sprite-Sprite distances and the list of all Sprites on this Level. The
 Sprite it's attached to then configures an Interaction with Sprite-specific data. Behaviors and Interactions are invoked
 by the Sprite they are attached to on every game time tick.
+## Redesign
+After implementing the interaction logic as described above I realized that approach can't work for interactions between the Sprites. Each Sprite handling its own part of interaction calls for simultaneous logic updates and makes variable interactions impossible. There is no good way to solve even trivial problems, like a random impact at collision. I figured there can be several good approaches: mediators that handle the interactions for all objects involved in it or pub-sub with one "interaction leader" making all the decisions and sending them out. For this game, with very limited interactions I decided to implement a mediator. So now the updated class diagram looks like the following:
+![Games2d class diagram drawio(1)](https://github.com/antonymouse/games2d/assets/44349420/f9697e8d-4f5c-48fe-a067-48ee911ddd1b)
+The BinaryInteraction implementations handle the interactions between the objects (player and plant, in this case). I decided not to implement that as a configuration option, as that doesn't add much to an application with an only Level. With more levels the interactions on a particular Level should, of course, be configurable.
