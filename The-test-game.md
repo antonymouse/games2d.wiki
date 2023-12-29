@@ -1,3 +1,5 @@
+This is what the running application with the test game looks like:
+![game](https://github.com/antonymouse/games2d/assets/44349420/3af848d3-19a3-465c-8426-bd926911cf8e)
 The test game for 2d platformer is about a frog 
 ![frog_v2_right_tile00](https://github.com/antonymouse/games2d/assets/44349420/4b5d1934-09ce-4db1-9bde-5c7bc1c7d903)
 jumping from one plant leaf 
@@ -8,3 +10,4 @@ jumping from one plant leaf
 There is also an evil frog-eating plant 
 ![plant00](https://github.com/antonymouse/games2d/assets/44349420/9100162c-c960-44ca-9e13-86f59445cff6)
  sitting in a predefined location(s) of the pond's map, waiting for the frog to jump nearby. The plant has a configurable max grab radius and if it sees frog jumping within that radius and can intercept the frog during the jump, it pounces. A successful pounce ends the level. Currently there is no reload or next level. Plant movements are also represented by configurable animations just like the frog's.
+
